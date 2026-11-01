@@ -10,6 +10,17 @@
       "hash": "7399080c1a1403f78298"
     }
   ],
+  "jishanvpn_dev": [
+    {
+      "User": "jishanvpn_dev",
+      "app_name": "AliNaj Build",
+      "status": "online",
+      "password": "jishanvpn",
+      "domain": "jishanvpn.win",
+      "post_api": "/v1/json/update",
+      "hash": "e0bfdf157aee01e01679"
+    }
+  ],
    "tunnelxv2ray_dev": [
     {
       "User": "tunnelxv2ray_dev",
