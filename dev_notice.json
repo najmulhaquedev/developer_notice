@@ -15,10 +15,10 @@
       "User": "medocaspulse_dev",
       "app_name": "AliNaj Build",
       "status": "online",
-      "password": "medocaspulsevpn",
+      "password": "medocaspulse",
       "domain": "medocasvipro.com",
       "post_api": "/v1/json/update",
-      "hash": "fd0826a7146e31e1bd50"
+      "hash": "5ec894265f107cae2b9b"
     }
   ],
   "jishanvpn_dev": [
