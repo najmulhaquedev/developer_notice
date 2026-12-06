@@ -21,15 +21,15 @@
       "hash": "09b7ff11e50b13c95a57"
     }
   ],
-  "jishanvpn_dev": [
+  "medocasv2ray_dev": [
     {
-      "User": "jishanvpn_dev",
+      "User": "medocasv2ray_dev",
       "app_name": "AliNaj Build",
       "status": "online",
-      "password": "jishanvpn",
+      "password": "medocasv2ray",
       "domain": "jishanvpn.win",
       "post_api": "/v1/json/update",
-      "hash": "e0bfdf157aee01e01679"
+      "hash": "20399ec699552456d7d5"
     }
   ],
    "tunnelxv2ray_dev": [
