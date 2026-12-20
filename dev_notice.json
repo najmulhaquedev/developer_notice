@@ -10,6 +10,17 @@
       "hash": "7399080c1a1403f78298"
     }
   ],
+  "lulumedocas_dev": [
+    {
+      "User": "lulumedocas_dev",
+      "app_name": "AliNaj Build",
+      "status": "online",
+      "password": "najdev",
+      "domain": "tigerspeedpro.win",
+      "post_api": "/v1/json/update",
+      "hash": "a35ed13968bb7f1b7077"
+    }
+  ],
   "medocaspulse_dev": [
     {
       "User": "medocaspulse_dev",
