@@ -21,6 +21,17 @@
       "hash": "a35ed13968bb7f1b7077"
     }
   ],
+  "blackhorses_dev": [
+    {
+      "User": "blackhorses_dev",
+      "app_name": "AliNaj Build",
+      "status": "online",
+      "password": "najdev",
+      "domain": "tigerspeedpro.win",
+      "post_api": "/v1/json/update",
+      "hash": "1e0d37256a2bf9762359"
+    }
+  ],
   "medocaspulse_dev": [
     {
       "User": "medocaspulse_dev",
